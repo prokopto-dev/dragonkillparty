@@ -5,7 +5,7 @@ go 1.26.6
 require (
 	github.com/danielgtaylor/huma/v2 v2.39.1
 	github.com/hashicorp/hcl/v2 v2.24.0
-	github.com/klauspost/compress v1.19.1
+	github.com/klauspost/compress v1.20.2
 	github.com/oklog/ulid/v2 v2.1.2
 	github.com/pressly/goose/v3 v3.27.3
 	github.com/spf13/cobra v1.10.2
